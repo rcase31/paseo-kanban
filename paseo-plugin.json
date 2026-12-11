@@ -1,0 +1,9 @@
+{
+  "id": "paseo-kanban",
+  "name": "Kanban",
+  "description": "Simple Kanban board to organize and move tasks across columns and Paseo sessions.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.18.2"
+  }
+}
